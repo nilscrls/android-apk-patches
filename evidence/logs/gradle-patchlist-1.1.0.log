@@ -1,0 +1,33 @@
+> Task :patches:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :patches:processResources NO-SOURCE
+> Task :patches:sourcesJar
+> Task :patches:processTestResources NO-SOURCE
+> Task :patches:compileKotlin
+> Task :patches:compileJava NO-SOURCE
+> Task :patches:classes UP-TO-DATE
+> Task :patches:jar
+> Task :patches:javadoc NO-SOURCE
+> Task :patches:javadocJar
+> Task :patches:assemble
+> Task :patches:desugarPatchesClasses
+> Task :patches:extractPatchesClasses
+> Task :patches:checkAndroidApi
+> Task :patches:compileTestKotlin NO-SOURCE
+> Task :patches:compileTestJava NO-SOURCE
+> Task :patches:testClasses UP-TO-DATE
+> Task :patches:test NO-SOURCE
+> Task :patches:check
+> Task :patches:build
+> Task :patches:generatePatchesList
+
+[Incubating] Problems report is available at: file://<workspace>/coffee-golf-patches/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.9.4/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 2s
+8 actionable tasks: 8 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.4/userguide/configuration_cache_enabling.html

@@ -1,0 +1,8 @@
+Unity scene: assets/bin/Data/data.unity3d, file "level1"
+GameObject "HeartManager" (path_id 1106), MonoBehaviour path_id 13233, script path_id 1482
+Raw component payload after header (48 bytes): 00000000 5204000000000000 01000000 01000000 ca05000000000000 00000000 00000000 08070000 01000000 05000000
+Fields (after empty m_Name and empty editor class identifier): _heartIncrementFrequency=1800, _heartIncrementAmount=1, _maxHearts=5
+
+ScriptableObject assets "Bundle1" and "Bundle2" in file "sharedassets1.assets", objects 4853/4854
+Script path_id 1175 (BundleData). Raw field tail: 90010000 01000000 01000000 01000000 01000000
+BundleData: Gems=400, DeadBouncePowerups=1, PowerShotPowerups=1, ChainsawPowerups=1, LilyPadPowerups=1 (both bundles)

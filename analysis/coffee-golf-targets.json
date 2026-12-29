@@ -1,0 +1,288 @@
+{
+  "artifact": {
+    "path": "apk/coffee-golf-2.5.3-arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libil2cpp.so",
+    "sha256": "a125f409420b9c1c02598b94535b5b8090b5ca65a991da12978017f731361e1a",
+    "unity_version": "6000.3.30f1",
+    "il2cpp_metadata_version": 39,
+    "file_offset_basis": "il2cpp metadata v39 dump; verified by ELF PT_LOAD and disassembly"
+  },
+  "targets": [
+    {
+      "option": "unlimitedPlay",
+      "method": "SaveManager.HasUnlimitedPlay",
+      "rva": "0x29D9F04",
+      "file_offset": "0x29D5F04",
+      "size": 8,
+      "original": "FE 0F 1E F8 F4 4F 01 A9",
+      "replacement": "20 00 80 52 C0 03 5F D6",
+      "effect": "force true"
+    },
+    {
+      "option": "unlimitedPlay",
+      "method": "HeartManager.GetHearts",
+      "rva": "0x29C5CB8",
+      "file_offset": "0x29C1CB8",
+      "size": 8,
+      "original": "FE 0F 1E F8 F4 4F 01 A9",
+      "replacement": "A0 00 80 52 C0 03 5F D6",
+      "effect": "return 5"
+    },
+    {
+      "option": "unlimitedPlay",
+      "method": "HeartManager.HasMaxHearts",
+      "rva": "0x29CD3B8",
+      "file_offset": "0x29C93B8",
+      "size": 8,
+      "original": "FE 0F 1E F8 F4 4F 01 A9",
+      "replacement": "20 00 80 52 C0 03 5F D6",
+      "effect": "force true"
+    },
+    {
+      "option": "unlimitedPlay",
+      "method": "HeartManager.DecrementHearts",
+      "rva": "0x29C4834",
+      "file_offset": "0x29C0834",
+      "size": 8,
+      "original": "FF C3 00 D1 FE 57 01 A9",
+      "replacement": "C0 03 5F D6 1F 20 03 D5",
+      "effect": "return without changing hearts"
+    },
+    {
+      "option": "removeForcedAds",
+      "method": "SaveManager.RemoveForcedAds",
+      "rva": "0x29DA6F8",
+      "file_offset": "0x29D66F8",
+      "size": 8,
+      "original": "FE 0F 1E F8 F4 4F 01 A9",
+      "replacement": "20 00 80 52 C0 03 5F D6",
+      "effect": "force true"
+    },
+    {
+      "option": "freeShopActions",
+      "method": "Economy.ClassicReplayCost",
+      "rva": "0x29B0DA4",
+      "file_offset": "0x29ACDA4",
+      "size": 8,
+      "original": "80 02 80 52 C0 03 5F D6",
+      "replacement": "00 00 80 52 C0 03 5F D6",
+      "effect": "return 0"
+    },
+    {
+      "option": "freeShopActions",
+      "method": "Economy.RefillHeartsCost",
+      "rva": "0x29B0DAC",
+      "file_offset": "0x29ACDAC",
+      "size": 8,
+      "original": "FE 0F 1E F8 F4 4F 01 A9",
+      "replacement": "00 00 80 52 C0 03 5F D6",
+      "effect": "return 0"
+    },
+    {
+      "option": "freeShopActions",
+      "method": "Economy.ExtraShotsCost",
+      "rva": "0x29B0DFC",
+      "file_offset": "0x29ACDFC",
+      "size": 8,
+      "original": "FE 0F 1E F8 F4 4F 01 A9",
+      "replacement": "00 00 80 52 C0 03 5F D6",
+      "effect": "return 0"
+    },
+    {
+      "option": "freeShopActions",
+      "method": "Economy.PowerupCost",
+      "rva": "0x29B0E4C",
+      "file_offset": "0x29ACE4C",
+      "size": 8,
+      "original": "FE 0F 1E F8 F4 4F 01 A9",
+      "replacement": "00 00 80 52 C0 03 5F D6",
+      "effect": "return 0"
+    },
+    {
+      "option": "infiniteCoins",
+      "method": "TournamentManager.GetCoins",
+      "rva": "0x29EBB2C",
+      "file_offset": "0x29E7B2C",
+      "size": 12,
+      "original": "FE 0F 1E F8 F4 4F 01 A9 94 B1 01 90",
+      "replacement": "E0 47 88 52 E0 01 A0 72 C0 03 5F D6",
+      "effect": "return 999999"
+    },
+    {
+      "option": "infiniteGems",
+      "method": "TournamentManager.GetGems",
+      "rva": "0x29EBDE8",
+      "file_offset": "0x29E7DE8",
+      "size": 12,
+      "original": "FE 0F 1E F8 F4 4F 01 A9 94 B1 01 90",
+      "replacement": "E0 47 88 52 E0 01 A0 72 C0 03 5F D6",
+      "effect": "return 999999"
+    },
+    {
+      "option": "unlockAllCosmetics",
+      "method": "CosmeticsManager.OwnsCosmetic",
+      "rva": "0x29BD0D8",
+      "file_offset": "0x29B90D8",
+      "size": 8,
+      "original": "FE 57 BE A9 F4 4F 01 A9",
+      "replacement": "20 00 80 52 C0 03 5F D6",
+      "effect": "force true"
+    },
+    {
+      "option": "unlockAllCosmetics",
+      "method": "CosmeticsManager.GetOwnedHats",
+      "rva": "0x29BF4AC",
+      "file_offset": "0x29BB4AC",
+      "size": 8,
+      "original": "FF 43 02 D1 FE 23 00 F9",
+      "replacement": "00 1C 40 F9 C0 03 5F D6",
+      "effect": "return the full hats list"
+    },
+    {
+      "option": "unlockAllCosmetics",
+      "method": "CosmeticsManager.GetOwnedSkins",
+      "rva": "0x29BF714",
+      "file_offset": "0x29BB714",
+      "size": 8,
+      "original": "FF 43 02 D1 FE 23 00 F9",
+      "replacement": "00 20 40 F9 C0 03 5F D6",
+      "effect": "return the full skins list"
+    },
+    {
+      "option": "unlockAllCosmetics",
+      "method": "CosmeticsManager.GetOwnedTrails",
+      "rva": "0x29BF97C",
+      "file_offset": "0x29BB97C",
+      "size": 8,
+      "original": "FF 43 02 D1 FE 23 00 F9",
+      "replacement": "00 24 40 F9 C0 03 5F D6",
+      "effect": "return the full trails list"
+    },
+    {
+      "option": "unlockAllCosmetics",
+      "method": "PlayerIconManager.GetOwnedPlayerIcons",
+      "rva": "0x29CF870",
+      "file_offset": "0x29CB870",
+      "size": 28,
+      "original": "FF 83 02 D1 FE 6F 05 A9 FA 67 06 A9 F8 5F 07 A9 F6 57 08 A9 F4 4F 09 A9 75 B2 01 90",
+      "replacement": "88 94 01 B0 08 45 46 F9 08 01 40 F9 08 5D 40 F9 08 01 40 F9 00 19 40 F9 C0 03 5F D6",
+      "effect": "return the full player-icon list"
+    },
+    {
+      "option": "maxPowerups",
+      "method": "PowerupManager.GetPowerupUnlockLevel",
+      "rva": "0x29D01CC",
+      "file_offset": "0x29CC1CC",
+      "size": 8,
+      "original": "08 04 00 51 1F 0D 00 71",
+      "replacement": "00 00 80 52 C0 03 5F D6",
+      "effect": "return 0 (unlocked)"
+    },
+    {
+      "option": "maxPowerups",
+      "method": "PowerupManager.GetPowerupCount",
+      "rva": "0x29D0544",
+      "file_offset": "0x29CC544",
+      "size": 8,
+      "original": "FF 43 01 D1 FE 13 00 F9",
+      "replacement": "60 0C 80 52 C0 03 5F D6",
+      "effect": "return 99"
+    },
+    {
+      "option": "unlockTournaments",
+      "method": "RemoteConfig.get_IgnoreTrophyGates",
+      "rva": "0x29D110C",
+      "file_offset": "0x29CD10C",
+      "size": 8,
+      "original": "FE 0F 1E F8 F4 4F 01 A9",
+      "replacement": "20 00 80 52 C0 03 5F D6",
+      "effect": "force true"
+    },
+    {
+      "option": "instantAdRewards",
+      "method": "AdButton.Trigger",
+      "rva": "0x29A61BC",
+      "file_offset": "0x29A21BC",
+      "size": 4,
+      "original": "FE 0F 1E F8",
+      "replacement": "60 00 00 14",
+      "effect": "branch to InvokeOnButtonPress"
+    },
+    {
+      "option": "instantAdRewards",
+      "method": "TimedAdButton.Trigger",
+      "rva": "0x29A7CF8",
+      "file_offset": "0x29A3CF8",
+      "size": 4,
+      "original": "FE 0F 1E F8",
+      "replacement": "48 00 00 14",
+      "effect": "branch to InvokeOnButtonPress"
+    },
+    {
+      "option": "instantAdRewards",
+      "method": "DailyUseAdButton.Trigger",
+      "rva": "0x29A6F28",
+      "file_offset": "0x29A2F28",
+      "size": 4,
+      "original": "FE 0F 1E F8",
+      "replacement": "6A 00 00 14",
+      "effect": "branch to InvokeOnAdSuccess"
+    },
+    {
+      "option": "instantAdRewards",
+      "method": "TimedAdButton.IsOnCooldown",
+      "rva": "0x29A7BE4",
+      "file_offset": "0x29A3BE4",
+      "size": 8,
+      "original": "FE 4F BF A9 F3 03 00 AA",
+      "replacement": "00 00 80 52 C0 03 5F D6",
+      "effect": "return false"
+    },
+    {
+      "option": "instantAdRewards",
+      "method": "DailyUseAdButton.GetMaxDailyUses",
+      "rva": "0x29A6BB8",
+      "file_offset": "0x29A2BB8",
+      "size": 8,
+      "original": "FE 0F 1E F8 F4 4F 01 A9",
+      "replacement": "E0 E1 84 52 C0 03 5F D6",
+      "effect": "return 9999"
+    },
+    {
+      "option": "instantAdRewards",
+      "method": "AdManager.IsRewardedAdLoaded",
+      "rva": "0x29BA0E0",
+      "file_offset": "0x29B60E0",
+      "size": 8,
+      "original": "FE 0F 1E F8 F4 4F 01 A9",
+      "replacement": "20 00 80 52 C0 03 5F D6",
+      "effect": "treat rewarded ad as loaded"
+    },
+    {
+      "option": "instantAdRewards",
+      "method": "AdManager.IsInterstitialAdLoaded",
+      "rva": "0x29BA194",
+      "file_offset": "0x29B6194",
+      "size": 8,
+      "original": "FE 0F 1E F8 F4 4F 01 A9",
+      "replacement": "20 00 80 52 C0 03 5F D6",
+      "effect": "treat interstitial ad as loaded"
+    },
+    {
+      "option": "removeProTourAds",
+      "method": "RemoteConfig.get_ShowProTourAds",
+      "rva": "0x29D0E60",
+      "file_offset": "0x29CCE60",
+      "size": 8,
+      "original": "FE 0F 1E F8 F4 4F 01 A9",
+      "replacement": "00 00 80 52 C0 03 5F D6",
+      "effect": "force false"
+    }
+  ],
+  "patch": {
+    "name": "Coffee Golf Unlock",
+    "version": "1.1.0",
+    "runtime_tested_on_tablet": true,
+    "save_restored_from_miui_backup": true
+  }
+}

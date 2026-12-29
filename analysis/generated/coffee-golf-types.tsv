@@ -1,0 +1,267 @@
+namespace	type	kind	base	type_def_index	line	method_count	field_count
+Shallot	IsometricFollowCameraController	class	MonoBehaviour	7376	663262	14	0
+Shallot	IsometricFreeCameraController	class	MonoBehaviour	7377	663342	7	0
+Shallot	InputHandler	class	MonoBehaviour	7394	663636	8	0
+Shallot	ButtonScaleOnPress	class	MonoBehaviour, IPointerDownHandler, IEventSystemHandler, IPointerUpHandler	7395	663696	4	0
+Shallot	DampHorizontalSpeed	class	MonoBehaviour	7396	663723	2	0
+Shallot	MaxHorizontalSpeed	class	MonoBehaviour	7397	663744	2	0
+Shallot	MirrorTargetPosition	class	MonoBehaviour	7398	663764	20	0
+Shallot	Utilities	class		7406	664015	32	0
+Shallot	FloatingCoinGain	class	MonoBehaviour	7407	664142	4	0
+Shallot	FloatingGemGain	class	MonoBehaviour	7408	664164	4	0
+Shallot.UI	Panel	class	MonoBehaviour	7410	664201	5	0
+Shallot.UI	PanelButton	class	MonoBehaviour	7412	664243	4	0
+Shallot.UI	PanelSwitcher	class	MonoBehaviour	7416	664344	10	0
+Shallot.CoffeeGolf	Achievement	class	ScriptableObject	7417	664388	4	0
+Shallot.CoffeeGolf	ActionInput	class	MonoBehaviour	7420	664470	13	0
+Shallot.CoffeeGolf	AdButton	class	MonoBehaviour	7423	664561	9	0
+Shallot.CoffeeGolf	DailyUseAdButton	class	MonoBehaviour	7427	664637	13	0
+Shallot.CoffeeGolf	TimedAdButton	class	MonoBehaviour	7431	664723	12	0
+Shallot.CoffeeGolf	Analytics	class	Singleton<Analytics>	7432	664778	60	0
+Shallot.CoffeeGolf	Ball	class	MonoBehaviour	7437	665042	30	0
+Shallot.CoffeeGolf	BallCosmeticPreviewMover	class	MonoBehaviour	7438	665188	2	0
+Shallot.CoffeeGolf	BallPrediction	class	MonoBehaviour	7439	665209	3	0
+Shallot.CoffeeGolf	BallShooter	class	MonoBehaviour	7443	665269	16	0
+Shallot.CoffeeGolf	BallSounds	class	MonoBehaviour	7444	665377	5	0
+Shallot.CoffeeGolf	BundleData	class	ScriptableObject	7445	665420	7	0
+Shallot.CoffeeGolf	ChainsawPowerupController	class	PowerupController	7447	665475	5	0
+Shallot.CoffeeGolf	BallTrailController	class	MonoBehaviour	7449	665530	17	0
+Shallot.CoffeeGolf	BallTrailManager	class	MonoBehaviour	7451	665625	9	0
+Shallot.CoffeeGolf	CosmeticData	class	ScriptableObject	7452	665674	3	0
+Shallot.CoffeeGolf	HatObjectDictionary	class	SerializableDictionary<HatData, GameObject>	7453	665699	1	0
+Shallot.CoffeeGolf	SkinObjectDictionary	class	SerializableDictionary<SkinData, GameObject>	7454	665709	1	0
+Shallot.CoffeeGolf	TrailObjectDictionary	class	SerializableDictionary<TrailData, BallTrailController>	7455	665719	4	0
+Shallot.CoffeeGolf	CosmeticsDisplay	class	MonoBehaviour	7457	665750	8	0
+Shallot.CoffeeGolf	HatData	class	CosmeticData	7458	665802	1	0
+Shallot.CoffeeGolf	HatSpinner	class	MonoBehaviour	7459	665814	2	0
+Shallot.CoffeeGolf	PlayerIconData	class	CosmeticData	7460	665833	1	0
+Shallot.CoffeeGolf	SkinData	class	CosmeticData	7461	665846	1	0
+Shallot.CoffeeGolf	TrailData	class	CosmeticData	7462	665856	1	0
+Shallot.CoffeeGolf	Economy	class		7463	665865	11	0
+Shallot.CoffeeGolf	GameStartedEvent	class		7464	665904	17	0
+Shallot.CoffeeGolf	GameFinishedEvent	class		7465	666005	27	0
+Shallot.CoffeeGolf	Flag	class	MonoBehaviour	7466	666161	8	0
+Shallot.CoffeeGolf	Mode	enum		7467	666211	0	0
+Shallot.CoffeeGolf	Theme	enum		7468	666221	0	0
+Shallot.CoffeeGolf	GameContext	class		7469	666239	2	0
+Shallot.CoffeeGolf	GatorQuestPlayerData	class		7470	666282	1	0
+Shallot.CoffeeGolf	GatorQuestSession	class		7472	666315	1	0
+Shallot.CoffeeGolf	Ghost	class	MonoBehaviour	7473	666335	19	0
+Shallot.CoffeeGolf	GhostData	class		7478	666494	8	0
+Shallot.CoffeeGolf	GhostManager	class	Singleton<GhostManager>	7479	666546	14	0
+Shallot.CoffeeGolf	GhostRecorder	class	MonoBehaviour	7480	666608	8	0
+Shallot.CoffeeGolf	Hole	class	MonoBehaviour	7482	666668	6	0
+Shallot.CoffeeGolf	HoleCompleteTrigger	class	MonoBehaviour	7483	666717	9	0
+Shallot.CoffeeGolf	IceSurface	class	MonoBehaviour	7484	666769	2	0
+Shallot.CoffeeGolf	InputMode	enum		7485	666790	0	0
+Shallot.CoffeeGolf	InputModeSelector	class	MonoBehaviour	7486	666799	2	0
+Shallot.CoffeeGolf	InputModeSwitcher	class	MonoBehaviour	7489	666847	4	0
+Shallot.CoffeeGolf	IsometricCamera	class	MonoBehaviour	7490	666873	10	0
+Shallot.CoffeeGolf	LevelGenerator	class	MonoBehaviour	7492	666938	9	0
+Shallot.CoffeeGolf	LilyPadPowerupController	class	PowerupController	7493	667021	2	0
+Shallot.CoffeeGolf	LilyPadSpawner	class	MonoBehaviour	7494	667041	4	0
+Shallot.CoffeeGolf	AchievementType	enum		7495	667070	0	0
+Shallot.CoffeeGolf	AchievementCategory	enum		7496	667101	0	0
+Shallot.CoffeeGolf	AchievementManager	class	Singleton<AchievementManager>	7497	667112	15	0
+Shallot.CoffeeGolf	AdManager	class	Singleton<AdManager>	7498	667183	32	0
+Shallot.CoffeeGolf	CosmeticsManager	class	Singleton<CosmeticsManager>	7502	667354	31	0
+Shallot.CoffeeGolf	DailySagaChallengeManager	class	Singleton<DailySagaChallengeManager>	7505	667504	12	0
+Shallot.CoffeeGolf	DeepLinkManager	class	Singleton<DeepLinkManager>	7507	667563	3	0
+Shallot.CoffeeGolf	EventBusManager	class	Singleton<EventBusManager>	7508	667582	2	0
+Shallot.CoffeeGolf	KeyName	enum		7509	667621	0	0
+Shallot.CoffeeGolf	FirebaseCustomUserPropertyManager	class		7510	667630	5	0
+Shallot.CoffeeGolf	ThemeLevelGeneratorDictionary	class	SerializableDictionary<Theme, LevelGenerator>	7511	667652	23	0
+Shallot.CoffeeGolf	GameManager	class	Singleton<GameManager>	7516	667808	67	0
+Shallot.CoffeeGolf	GatorQuestManager	class	Singleton<GatorQuestManager>	7521	668179	32	0
+Shallot.CoffeeGolf	HandicapManager	class	Singleton<HandicapManager>	7524	668329	8	0
+Shallot.CoffeeGolf	HeartManager	class	Singleton<HeartManager>	7526	668381	10	0
+Shallot.CoffeeGolf	LeaderboardManager	class	Singleton<LeaderboardManager>	7530	668493	5	0
+Shallot.CoffeeGolf	NotificationManager	class	Singleton<NotificationManager>	7531	668516	7	0
+Shallot.CoffeeGolf	PlayerIconManager	class	Singleton<PlayerIconManager>	7534	668586	8	0
+Shallot.CoffeeGolf	PowerupManager	class	Singleton<PowerupManager>	7539	668685	11	0
+Shallot.CoffeeGolf	RemoteConfig	class		7540	668742	57	0
+Shallot.CoffeeGolf	RemoteConfigManager	class	Singleton<RemoteConfigManager>	7545	669067	17	0
+Shallot.CoffeeGolf	SagaLeaderboardManager	class	Singleton<SagaLeaderboardManager>	7550	669218	10	0
+Shallot.CoffeeGolf	SagaProgressionRewardManager	class	Singleton<SagaProgressionRewardManager>	7552	669283	17	0
+Shallot.CoffeeGolf	SagaStatsCache	class	Singleton<SagaStatsCache>	7555	669389	13	0
+Shallot.CoffeeGolf	KeyQueue	class		7556	669440	4	0
+Shallot.CoffeeGolf	SaveManager	class	Singleton<SaveManager>	7571	669815	45	0
+Shallot.CoffeeGolf	SettingsManager	class	Singleton<SettingsManager>	7572	669985	10	0
+Shallot.CoffeeGolf	SocialManager	class	Singleton<SocialManager>	7595	670455	33	0
+Shallot.CoffeeGolf	Tournament	class		7596	670595	2	0
+Shallot.CoffeeGolf	TournamentManager	class	Singleton<TournamentManager>	7599	670653	22	0
+Shallot.CoffeeGolf	MeshCombine	class	MonoBehaviour	7601	670744	1	0
+Shallot.CoffeeGolf	MirrorPolyLine	class	MonoBehaviour	7602	670756	2	0
+Shallot.CoffeeGolf	ObjectRandomizer	class	MonoBehaviour	7603	670774	2	0
+Shallot.CoffeeGolf	OpenSagaMapTutorial	class	Singleton<OpenSagaMapTutorial>	7604	670792	3	0
+Shallot.CoffeeGolf	PlayerIcon	class	ScriptableObject	7605	670814	1	0
+Shallot.CoffeeGolf	PowerupController	class	MonoBehaviour	7606	670828	3	0
+Shallot.CoffeeGolf	PropGenerator	class	MonoBehaviour	7607	670853	1	0
+Shallot.CoffeeGolf	RecordingCaptureCamera	class	Singleton<RecordingCaptureCamera>	7608	670868	3	0
+Shallot.CoffeeGolf	RegisterShownHowToPlay	class	MonoBehaviour	7609	670893	2	0
+Shallot.CoffeeGolf	RenderTextureCapture	class	MonoBehaviour	7610	670905	4	0
+Shallot.CoffeeGolf	RotateToRigidbodyVelocity	class	MonoBehaviour	7611	670943	2	0
+Shallot.CoffeeGolf	SagaLevelData	class	ScriptableObject	7612	670960	1	0
+Shallot.CoffeeGolf	SagaManager	class	Singleton<SagaManager>	7615	671015	22	0
+Shallot.CoffeeGolf	SagaMapLevelNodeObjectRandomizer	class	MonoBehaviour	7616	671103	3	0
+Shallot.CoffeeGolf	SagaMapLevelNodeTileCollection	class	MonoBehaviour	7617	671126	3	0
+Shallot.CoffeeGolf	SagaProgressionRewardData	class	ScriptableObject	7618	671159	1	0
+Shallot.CoffeeGolf	SagaWorldData	class	ScriptableObject	7619	671174	2	0
+Shallot.CoffeeGolf	SagaWorldSaveData	class		7620	671192	1	0
+Shallot.CoffeeGolf	ScatterPropGenerator	class	PropGenerator	7621	671204	7	0
+Shallot.CoffeeGolf	ScoreTracker	class	MonoBehaviour	7626	671402	14	0
+Shallot.CoffeeGolf	BaristaService	class	Singleton<BaristaService>	7630	671571	6	0
+Shallot.CoffeeGolf	MochaService	class	Singleton<MochaService>	7641	671902	11	0
+Shallot.CoffeeGolf	TouristaService	class	Singleton<TouristaService>	7654	672253	10	0
+Shallot.CoffeeGolf	ShotRng	class		7655	672297	3	0
+Shallot.CoffeeGolf	Sounds	class	Singleton<Sounds>	7656	672315	7	0
+Shallot.CoffeeGolf	StartGatorQuestTutorial	class	Singleton<StartGatorQuestTutorial>	7657	672356	3	0
+Shallot.CoffeeGolf	ThemeEnvironment	class	MonoBehaviour	7658	672377	3	0
+Shallot.CoffeeGolf	TournamentConfig	class	ScriptableObject	7659	672407	2	0
+Shallot.CoffeeGolf	TreeGenerator	class	PropGenerator	7660	672432	3	0
+Shallot.CoffeeGolf	AchievementCompletedNotification	class	Singleton<AchievementCompletedNotification>	7661	672469	5	0
+Shallot.CoffeeGolf	AchievementDisplay	class	MonoBehaviour	7662	672506	11	0
+Shallot.CoffeeGolf	AchievementGroup	class	MonoBehaviour	7664	672585	7	0
+Shallot.CoffeeGolf	BundleButton	class	MonoBehaviour	7665	672631	5	0
+Shallot.CoffeeGolf	ButtonAvailabilityToggle	class	MonoBehaviour	7666	672678	2	0
+Shallot.CoffeeGolf	ButtonAvailabilityToggleComponent	class	MonoBehaviour	7667	672693	4	0
+Shallot.CoffeeGolf	CalendarButton	class	MonoBehaviour	7668	672717	3	0
+Shallot.CoffeeGolf	ChangeNameTutorial	class	Singleton<ChangeNameTutorial>	7669	672736	3	0
+Shallot.CoffeeGolf	ClassicReplayGemButton	class	MonoBehaviour	7670	672757	3	0
+Shallot.CoffeeGolf	ClubSwitchTutorial	class	Singleton<ClubSwitchTutorial>	7671	672776	3	0
+Shallot.CoffeeGolf	CoffeeGolfDayDisplay	class	Singleton<CoffeeGolfDayDisplay>	7672	672797	3	0
+Shallot.CoffeeGolf	CoinButton	class	MonoBehaviour	7673	672838	6	0
+Shallot.CoffeeGolf	CoinDisplay	class	MonoBehaviour	7674	672872	7	0
+Shallot.CoffeeGolf	CoinPurchaseButton	class	MonoBehaviour	7675	672912	5	0
+Shallot.CoffeeGolf	CoinRVAvailableNotification	class	MonoBehaviour	7676	672943	6	0
+Shallot.CoffeeGolf	CoinRVButton	class	MonoBehaviour	7677	672975	4	0
+Shallot.CoffeeGolf	ConfirmPowerupPurchaseSubPanel	class	MonoBehaviour	7678	672997	5	0
+Shallot.CoffeeGolf	CosmeticPurchaseButton	class	MonoBehaviour	7679	673055	5	0
+Shallot.CoffeeGolf	CosmeticRewardDisplay	class	MonoBehaviour	7680	673094	22	0
+Shallot.CoffeeGolf	CurrencyGainOverlay	class	Singleton<CurrencyGainOverlay>	7684	673248	17	0
+Shallot.CoffeeGolf	DailyRefreshTimerDisplay	class	MonoBehaviour	7685	673328	2	0
+Shallot.CoffeeGolf	DailySagaChallengeDisplay	class	MonoBehaviour	7686	673348	7	0
+Shallot.CoffeeGolf	DailySagaChallengeRewardsDisplay	class	MonoBehaviour	7687	673379	3	0
+Shallot.CoffeeGolf	DayDisplay	class	MonoBehaviour	7688	673406	4	0
+Shallot.CoffeeGolf	DisplayForSelectedPowerup	class	MonoBehaviour	7689	673429	3	0
+Shallot.CoffeeGolf	EmailDisplay	class	MonoBehaviour	7690	673449	2	0
+Shallot.CoffeeGolf	FadeForShotAim	class	MonoBehaviour	7691	673465	2	0
+Shallot.CoffeeGolf	FireflyAnimation	class	MonoBehaviour	7692	673487	4	0
+Shallot.CoffeeGolf	FitChildContent	class	MonoBehaviour	7693	673531	5	0
+Shallot.CoffeeGolf	FlagProgressDisplay	class	MonoBehaviour	7694	673563	4	0
+Shallot.CoffeeGolf	FloatingPowerupGain	class	MonoBehaviour	7695	673591	4	0
+Shallot.CoffeeGolf	FocusRect	class	MonoBehaviour	7696	673614	7	0
+Shallot.CoffeeGolf	FriendDisplayComparer	class	IComparer<FriendDisplay>	7697	673651	2	0
+Shallot.CoffeeGolf	FriendDisplay	class	MonoBehaviour	7699	673672	18	0
+Shallot.CoffeeGolf	FriendList	class	MonoBehaviour	7701	673781	14	0
+Shallot.CoffeeGolf	FriendRequestNotification	class	Singleton<FriendRequestNotification>	7702	673840	6	0
+Shallot.CoffeeGolf	GatorQuestButton	class	MonoBehaviour	7703	673867	30	0
+Shallot.CoffeeGolf	GatorQuestCompleteSubPanel	class	MonoBehaviour	7707	674029	12	0
+Shallot.CoffeeGolf	GatorQuestInfoSubPanel	class	MonoBehaviour	7708	674118	66	0
+Shallot.CoffeeGolf	GatorQuestLeaderboardDisplay	class	MonoBehaviour	7717	674487	11	0
+Shallot.CoffeeGolf	GatorQuestLeaderboardEntry	class	MonoBehaviour	7718	674540	8	0
+Shallot.CoffeeGolf	GatorQuestLevelNode	class	MonoBehaviour	7719	674588	14	0
+Shallot.CoffeeGolf	GatorQuestLoadingPlayerDisplay	class	MonoBehaviour	7720	674653	8	0
+Shallot.CoffeeGolf	GatorQuestLoadingSubPanel	class	MonoBehaviour	7722	674712	8	0
+Shallot.CoffeeGolf	GatorQuestPlayerIcon	class	MonoBehaviour	7723	674757	19	0
+Shallot.CoffeeGolf	GatorQuestSubPanel	class	MonoBehaviour	7729	674891	26	0
+Shallot.CoffeeGolf	GemButton	class	MonoBehaviour	7730	675040	6	0
+Shallot.CoffeeGolf	GemDisplay	class	MonoBehaviour	7731	675074	7	0
+Shallot.CoffeeGolf	GemPurchaseButton	class	MonoBehaviour	7732	675114	7	0
+Shallot.CoffeeGolf	GemRVAvailableNotification	class	MonoBehaviour	7733	675151	6	0
+Shallot.CoffeeGolf	GemRVButton	class	MonoBehaviour	7734	675183	3	0
+Shallot.CoffeeGolf	GhostScoreCard	class	ScoreCard	7735	675204	2	0
+Shallot.CoffeeGolf	GoToLink	class	MonoBehaviour	7736	675220	2	0
+Shallot.CoffeeGolf	HatSelector	class	MonoBehaviour	7737	675236	5	0
+Shallot.CoffeeGolf	HatSelectorBuilder	class	MonoBehaviour	7738	675264	5	0
+Shallot.CoffeeGolf	HeartCountdownDisplay	class	MonoBehaviour	7739	675292	3	0
+Shallot.CoffeeGolf	HeartDisplay	class	MonoBehaviour	7740	675311	7	0
+Shallot.CoffeeGolf	HeartbreakOverlay	class	Singleton<HeartbreakOverlay>	7741	675351	2	0
+Shallot.CoffeeGolf	HideForHideProTourTrophies	class	MonoBehaviour	7742	675375	8	0
+Shallot.CoffeeGolf	ImageAnimation	class	MonoBehaviour	7744	675429	14	0
+Shallot.CoffeeGolf	InsufficientFundsBuyInPurchaseButton	class	MonoBehaviour	7745	675494	5	0
+Shallot.CoffeeGolf	InsufficientFundsSubPanel	class	MonoBehaviour	7746	675526	7	0
+Shallot.CoffeeGolf	LoadingOverlay	class	Singleton<LoadingOverlay>	7751	675618	4	0
+Shallot.CoffeeGolf	Magnifier	class	MonoBehaviour	7752	675656	3	0
+Shallot.CoffeeGolf	MainPanelBottomButton	class	MonoBehaviour	7753	675683	10	0
+Shallot.CoffeeGolf	MainPanelBottomButtonScrollbar	class	MonoBehaviour	7754	675760	2	0
+Shallot.CoffeeGolf	MainPanelHeaderHide	class	MonoBehaviour	7755	675778	3	0
+Shallot.CoffeeGolf	OpponentBallTracker	class	MonoBehaviour	7756	675801	5	0
+Shallot.CoffeeGolf	AddFriendOverlay	class	Singleton<AddFriendOverlay>	7757	675836	6	0
+Shallot.CoffeeGolf	ToastOverlay	class	Singleton<ToastOverlay>	7759	675875	3	0
+Shallot.CoffeeGolf	AchievementsPanel	class	MonoBehaviour	7760	675900	2	0
+Shallot.CoffeeGolf	AddFriendPanel	class	MonoBehaviour	7761	675922	3	0
+Shallot.CoffeeGolf	AlreadyPlayedPanel	class	MonoBehaviour	7762	675943	12	0
+Shallot.CoffeeGolf	CalendarPanel	class	MonoBehaviour	7764	676026	14	0
+Shallot.CoffeeGolf	CoffeePoolInfoPanel	class	MonoBehaviour	7766	676123	18	0
+Shallot.CoffeeGolf	ConfirmForfeitPanel	class	MonoBehaviour	7767	676235	2	0
+Shallot.CoffeeGolf	ConfirmLogoutPanel	class	MonoBehaviour	7768	676251	2	0
+Shallot.CoffeeGolf	ConfirmMulliganSubpanel	class	MonoBehaviour	7769	676263	1	0
+Shallot.CoffeeGolf	CosmeticsPanel	class	MonoBehaviour	7773	676342	16	0
+Shallot.CoffeeGolf	DailySagaChallengeRewardsPanel	class	MonoBehaviour	7774	676426	8	0
+Shallot.CoffeeGolf	DeleteAccountPanel	class	MonoBehaviour	7775	676473	4	0
+Shallot.CoffeeGolf	DiscordPanel	class	MonoBehaviour	7776	676499	10	0
+Shallot.CoffeeGolf	FindingMatchPanel	class	MonoBehaviour	7778	676561	6	0
+Shallot.CoffeeGolf	ForgotPasswordPanel	class	MonoBehaviour	7779	676597	3	0
+Shallot.CoffeeGolf	HomePanel	class	MonoBehaviour	7780	676620	2	0
+Shallot.CoffeeGolf	LoginPanel	class	MonoBehaviour	7781	676640	13	0
+Shallot.CoffeeGolf	MainPanel	class	MonoBehaviour	7784	676726	52	0
+Shallot.CoffeeGolf	MatchPanel	class	MonoBehaviour	7790	677048	18	0
+Shallot.CoffeeGolf	NoInternetPanel	class	MonoBehaviour	7791	677148	2	0
+Shallot.CoffeeGolf	OutOfShotsSubpanel	class	MonoBehaviour	7792	677160	8	0
+Shallot.CoffeeGolf	PlayPanel	class	MonoBehaviour	7793	677230	15	0
+Shallot.CoffeeGolf	PowerupUnlockedSubpanel	class	MonoBehaviour	7794	677336	4	0
+Shallot.CoffeeGolf	PurchasePowerupSubpanel	class	MonoBehaviour	7795	677388	5	0
+Shallot.CoffeeGolf	RefillHeartsSubpanel	class	MonoBehaviour	7796	677447	2	0
+Shallot.CoffeeGolf	RegisterAccountPanel	class	MonoBehaviour	7797	677465	4	0
+Shallot.CoffeeGolf	SagaCourseCompletePanel	class	MonoBehaviour	7798	677498	8	0
+Shallot.CoffeeGolf	SagaPanel	class	MonoBehaviour	7800	677580	10	0
+Shallot.CoffeeGolf	SagaPlayPanel	class	MonoBehaviour	7801	677641	5	0
+Shallot.CoffeeGolf	SagaProgressionRewardPanel	class	MonoBehaviour	7802	677709	16	0
+Shallot.CoffeeGolf	ScorecardPanel	class	Singleton<ScorecardPanel>	7804	677829	9	0
+Shallot.CoffeeGolf	CosmeticDataDictionary	class	SerializableDictionary<string, CosmeticData>	7805	677895	5	0
+Shallot.CoffeeGolf	SettingsPanel	class	MonoBehaviour	7807	677929	12	0
+Shallot.CoffeeGolf	ShopPanel	class	MonoBehaviour	7808	678004	19	0
+Shallot.CoffeeGolf	SocialPanel	class	MonoBehaviour	7810	678133	15	0
+Shallot.CoffeeGolf	TournamentsPanel	class	MonoBehaviour	7812	678226	17	0
+Shallot.CoffeeGolf	PlayerDisplay	class	MonoBehaviour	7813	678329	4	0
+Shallot.CoffeeGolf	PlayerIconDisplay	class	MonoBehaviour	7814	678360	7	0
+Shallot.CoffeeGolf	PlayerIconSelector	class	MonoBehaviour	7815	678395	5	0
+Shallot.CoffeeGolf	PlayerIconSelectorBuilder	class	MonoBehaviour	7816	678423	5	0
+Shallot.CoffeeGolf	PlayerNameDisplay	class	MonoBehaviour	7817	678451	5	0
+Shallot.CoffeeGolf	PlayerScoreCard	class	ScoreCard	7818	678478	2	0
+Shallot.CoffeeGolf	PopOnEnable	class	MonoBehaviour	7819	678494	2	0
+Shallot.CoffeeGolf	PowerupButton	class	MonoBehaviour	7820	678509	8	0
+Shallot.CoffeeGolf	PowerupShopPurchaseButton	class	MonoBehaviour	7821	678562	8	0
+Shallot.CoffeeGolf	PowerupTutorial	class	Singleton<PowerupTutorial>	7822	678608	9	0
+Shallot.CoffeeGolf	ProTourRewardsGroup	class	MonoBehaviour	7824	678670	5	0
+Shallot.CoffeeGolf	ResetButton	class	MonoBehaviour	7825	678704	16	0
+Shallot.CoffeeGolf	SagaMap	class	MonoBehaviour	7829	678825	29	0
+Shallot.CoffeeGolf	SagaMapLevelNode	class	MonoBehaviour	7832	678986	20	0
+Shallot.CoffeeGolf	SagaMapLevelNodeDot	class	MonoBehaviour	7834	679122	6	0
+Shallot.CoffeeGolf	SagaMapLevelNodeTile	class	MonoBehaviour	7835	679162	3	0
+Shallot.CoffeeGolf	SagaMapPlayerIconDisplay	class	MonoBehaviour	7836	679186	3	0
+Shallot.CoffeeGolf	SagaProgressionRewardsButton	class	MonoBehaviour	7837	679208	2	0
+Shallot.CoffeeGolf	SagaRankDisplay	class	MonoBehaviour	7838	679226	8	0
+Shallot.CoffeeGolf	SagaRankDisplayWithIndicator	class	MonoBehaviour	7839	679262	14	0
+Shallot.CoffeeGolf	SagaScorecard	class	MonoBehaviour	7840	679323	6	0
+Shallot.CoffeeGolf	SagaStreakDisplay	class	MonoBehaviour	7841	679359	7	0
+Shallot.CoffeeGolf	ScoreCard	class	MonoBehaviour	7842	679392	5	0
+Shallot.CoffeeGolf	ScoreCardButton	class	MonoBehaviour	7843	679431	2	0
+Shallot.CoffeeGolf	ScrollingImage	class	MonoBehaviour	7844	679444	5	0
+Shallot.CoffeeGolf	SettingsButton	class	MonoBehaviour	7845	679481	2	0
+Shallot.CoffeeGolf	SkinSelector	class	MonoBehaviour	7846	679497	5	0
+Shallot.CoffeeGolf	SkinSelectorBuilder	class	MonoBehaviour	7847	679525	5	0
+Shallot.CoffeeGolf	StreakDisplay	class	MonoBehaviour	7848	679553	2	0
+Shallot.CoffeeGolf	TournamentButton	class	MonoBehaviour	7849	679569	12	0
+Shallot.CoffeeGolf	TrailSelector	class	MonoBehaviour	7850	679653	5	0
+Shallot.CoffeeGolf	TrailSelectorBuilder	class	MonoBehaviour	7851	679681	5	0
+Shallot.CoffeeGolf	TrophyDisplay	class	MonoBehaviour	7852	679709	5	0
+Shallot.CoffeeGolf	TutorialShoot	class	MonoBehaviour	7853	679735	4	0
+Shallot.CoffeeGolf	TutorialSpinCamera	class	MonoBehaviour	7854	679764	5	0
+Shallot.CoffeeGolf	UserIDDisplay	class	MonoBehaviour	7855	679796	2	0
+Shallot.CoffeeGolf	iAPButtonPrice	class	MonoBehaviour	7856	679812	2	0
+Shallot.CoffeeGolf	ZenGardenRockGenerator	class	PropGenerator	7857	679828	3	0
+Shallot.CoffeeGolf	ZenGardenRockPlacement	class	MonoBehaviour	7858	679849	1	0
+Shallot.CoffeeGolf	iAPRestorer	class	MonoBehaviour	7859	679858	2	0
+Shallot.CoffeeGolf.UI	ClubButton	class	MonoBehaviour	7860	679870	6	0
