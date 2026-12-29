@@ -13,3 +13,5 @@ the instructions in [`../INSTALL-AND-SAVE.md`](../INSTALL-AND-SAVE.md). This rep
 include a game APK or pre-patched game APK; you need your own Coffee Golf 2.5.3 arm64 bundle.
 
 A local Morphe Manager source does not publish anything. Import it via **Sources → + → Local**.
+For a remote source, use the **Add to Morphe** button in the root README or add the repository
+URL; root [`../patches-bundle.json`](../patches-bundle.json) points to this release asset.

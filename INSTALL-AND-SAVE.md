@@ -4,6 +4,19 @@ This repository contains the **patch**, not a pre-patched game APK. Use the patc
 Golf 2.5.3 (versionCode 76, arm64-v8a) bundle that you already have, then install the patched
 APK you produce.
 
+## Add the source
+
+The quickest option is the **Add to Morphe** button at the top of the
+[README](README.md), or add this repository as a remote source manually:
+
+```text
+https://github.com/nilscrls/coffee-golf-patches
+```
+
+The repository's root [`patches-bundle.json`](patches-bundle.json) points to the `v1.1.0` release
+asset `patches-1.1.0.mpp`. A remote source updates automatically. A local bundle can also be
+added as described below.
+
 ## Apply the patch
 
 The prebuilt bundle is [`dist/patches-1.1.0.mpp`](dist/patches-1.1.0.mpp).

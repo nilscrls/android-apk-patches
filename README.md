@@ -10,12 +10,28 @@ The repository is **not** affiliated with Shallot Games or with the Morphe patch
 > patch bundle. It does not contain Coffee Golf APKs, pre-patched APKs, account data, tokens,
 > device backups, device serials, or the player's screenshots that show a display name or email.
 
+<a href="https://morphe.software/add-source?github=nilscrls/coffee-golf-patches&amp;app=com.shallotgames.coffeegolf&amp;appName=Coffee%20Golf&amp;appIcon=https%3A%2F%2Fraw.githubusercontent.com%2Fnilscrls%2Fcoffee-golf-patches%2Fmain%2Fassets%2Fcoffee-golf-icon.png">
+  <img src="assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
+</a>
+
+Click the button to open Morphe and add this repository as a patch source scoped to Coffee Golf.
+Alternatively, add `https://github.com/nilscrls/coffee-golf-patches` manually in Morphe's
+**Sources** screen.
+
+The source metadata is at [`patches-bundle.json`](patches-bundle.json), which points at the
+`v1.1.0` release asset. The repository has no game APK; you still need your own Coffee Golf
+2.5.3 arm64 APK/APKM.
+
 ## Quick use
 
-The prebuilt patch bundle is [`dist/patches-1.1.0.mpp`](dist/patches-1.1.0.mpp). It does not
-contain the game; use it with your own Coffee Golf 2.5.3 arm64 APK/APKM.
+The prebuilt patch bundle is [`dist/patches-1.1.0.mpp`](dist/patches-1.1.0.mpp).
 
-### Morphe Manager (Android, entirely local)
+### Morphe Manager (remote source)
+
+Use the **Add to Morphe** button above, or add the repository URL as a remote source. The
+source scope is only Coffee Golf. It updates from the repository metadata.
+
+### Morphe Manager (local bundle)
 
 1. Copy `dist/patches-1.1.0.mpp` to the device.
 2. Open **Morphe Manager** → **Sources** → **+** → **Local**.
@@ -23,9 +39,9 @@ contain the game; use it with your own Coffee Golf 2.5.3 arm64 APK/APKM.
 4. Enable the source (it appears as **Nils Coffee Golf Patches**, version **1.1.0**).
 5. Open Coffee Golf, select **Coffee Golf Unlock**, and patch.
 
-No public patch source or GitHub URL is needed. A local source never updates automatically; use
-**Update** on the source card to select a newer `.mpp` later. You can also open the `.mpp` from a
-file manager and choose **Open with Morphe**.
+A local source never updates automatically; use **Update** on the source card to select a newer
+`.mpp` later. You can also open the `.mpp` from a file manager and choose **Open with Morphe**.
+The local route does not require adding this repository as a remote source.
 
 ### Morphe Desktop
 
@@ -107,10 +123,13 @@ powerups, and tournament-gate checks are shown in the other evidence screenshots
 analysis/         reverse-engineering and save-preservation notes + generated maps
 patch/            Gradle Morphe patch project source
 dist/             prebuilt patches-1.1.0.mpp
+patches-bundle.json  Morphe source metadata (points at the v1.1.0 release asset)
+patches-list.json    generated patch/target metadata for source consumers
+assets/           Add to Morphe badge and Coffee Golf app icon
 evidence/         AndroidManifest, safe screenshots, and build/patch logs
 research/         pinned upstream research references
 tools/            disassembly and xref helper scripts
-INSTALL-AND-SAVE.md  local import, installation, and save migration
+INSTALL-AND-SAVE.md  source import, installation, and save migration
 ```
 
 ## Reproduction
@@ -148,7 +167,8 @@ The output is `patch/patches/build/libs/patches-1.1.0.mpp`.
 GPLv3 for the patch source and the repository's original research notes. See
 [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
-Coffee Golf, its game content, and the game screenshots in `evidence/` belong to Shallot Games
-and are included only as research commentary; they are not relicensed by this repository.
+Coffee Golf, its game content, the app icon in `assets/`, and the game screenshots in `evidence/`
+belong to Shallot Games and are included only as research commentary; they are not relicensed by
+this repository.
 Morphe is a separate project; its name and tooling are used only as the patching tool. The
 repository title intentionally does not use "Morphe" as its primary name.

@@ -105,10 +105,11 @@ contain no save, account, or token data.
 ## Sharing
 
 The prebuilt bundle and this source are the shareable artifacts in this repository. The repo
-intentionally contains no game APK and no save data. See the repository root
-[`INSTALL-AND-SAVE.md`](../INSTALL-AND-SAVE.md) for local Morphe Manager import steps. Keep any
-pre-patched APK to people who already own Coffee Golf; do not publish or sell a modified copy of
-the game.
+intentionally contains no game APK and no save data. The root
+[`patches-bundle.json`](../patches-bundle.json) makes the repository addable as a remote Morphe
+source; see [`INSTALL-AND-SAVE.md`](../INSTALL-AND-SAVE.md) for remote and local import steps.
+Keep any pre-patched APK to people who already own Coffee Golf; do not publish or sell a modified
+copy of the game.
 
 ## Research and evidence
 
