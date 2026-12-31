@@ -1,0 +1,122 @@
+{
+  "package": "com.multicastgames.butcher",
+  "version_name": "2.2.5",
+  "version_code": 62,
+  "source": {
+    "bundle": "assets/aa/Android/boot_scenes_all_7c811994fa5c6b48350c26e20ae77eea.bundle",
+    "serialized_file": "CAB-72f8adf4c5260ac726a89f7eb268c365.sharedAssets",
+    "asset_name": "IAPProducts Config",
+    "script": "Codebase.In_apps.IAPProductsConfig",
+    "object_path_id": 18
+  },
+  "product_keys": [
+    {
+      "name": "Gems1",
+      "value": 1,
+      "in_app_value": 20,
+      "description": "gem package 1"
+    },
+    {
+      "name": "Gems2",
+      "value": 2,
+      "in_app_value": 50,
+      "description": "gem package 2"
+    },
+    {
+      "name": "Gems3",
+      "value": 3,
+      "in_app_value": 100,
+      "description": "gem package 3"
+    },
+    {
+      "name": "Gems4",
+      "value": 4,
+      "in_app_value": 200,
+      "description": "gem package 4"
+    },
+    {
+      "name": "Gems5",
+      "value": 5,
+      "in_app_value": 500,
+      "description": "gem package 5"
+    },
+    {
+      "name": "Gems6",
+      "value": 6,
+      "in_app_value": 1000,
+      "description": "gem package 6"
+    },
+    {
+      "name": "EventBoost1",
+      "value": 10,
+      "in_app_value": 30,
+      "description": "event boost 1"
+    },
+    {
+      "name": "EventBoost2",
+      "value": 11,
+      "in_app_value": 250,
+      "description": "event boost 2"
+    },
+    {
+      "name": "NoAds",
+      "value": 20,
+      "in_app_value": 290,
+      "description": "no-ads entitlement"
+    },
+    {
+      "name": "IslandPass1",
+      "value": 30,
+      "in_app_value": 120,
+      "description": "island pass tier 1"
+    },
+    {
+      "name": "IslandPass2",
+      "value": 31,
+      "in_app_value": 200,
+      "description": "island pass tier 2"
+    },
+    {
+      "name": "IslandPass3",
+      "value": 32,
+      "in_app_value": 300,
+      "description": "island pass tier 3"
+    },
+    {
+      "name": "IslandPass4",
+      "value": 33,
+      "in_app_value": 450,
+      "description": "island pass tier 4"
+    },
+    {
+      "name": "IslandPass5",
+      "value": 34,
+      "in_app_value": 600,
+      "description": "island pass tier 5"
+    },
+    {
+      "name": "SoulPass",
+      "value": 40,
+      "in_app_value": 180,
+      "description": "soul pass"
+    },
+    {
+      "name": "CrystalPass",
+      "value": 41,
+      "in_app_value": 180,
+      "description": "crystal pass"
+    },
+    {
+      "name": "ChaoticSoulOffer",
+      "value": 42,
+      "in_app_value": 300,
+      "description": "chaotic soul offer"
+    }
+  ],
+  "notes": [
+    "ProductKey values are from Codebase.In_apps.ProductKey.",
+    "inAppValue is the serialized integer in ProductConfig; its exact gameplay meaning is not established in the inspected code.",
+    "The config does not store storefront product-ID strings. IAPManager.GetStoreId resolves them through IPaymentsService.GetStoreSpecificProductId at runtime.",
+    "Payment providers present include Google Play Billing/Unity IAP, RuStore, Xsolla, Yandex Pay, web checkout, and confirmation-only payments."
+  ]
+}

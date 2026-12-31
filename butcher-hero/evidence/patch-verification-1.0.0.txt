@@ -1,0 +1,39 @@
+== All eight options ==
+original size: 40332408
+patched  size: 40332408
+original sha256: ca6cf6540a6c56fe6f83f368da4c78833807b8df594868e73f88161976544815
+patched  sha256: e794ed56b464e73d06390ac44c6d628507c57f389677eb4985f7cd368602ea38
+diff bytes: 96
+PATCHED  0x146AC04 Codebase.Economy.CurrencyModel.Get
+PATCHED  0x146ADD4 Codebase.Economy.CurrencyModel.HasEnough
+PATCHED  0x146AD24 Codebase.Economy.CurrencyModel.TrySpend
+PATCHED  0x12F26FC Codebase.Player.Models.PlayerModel.get_Gems
+PATCHED  0x12F285C Codebase.Player.Models.PlayerModel.set_Gems
+PATCHED  0x1424350 Codebase.Unit.Systems.UnitDamageSystem.ApplyDamageToPlayer
+PATCHED  0x1426424 Codebase.Unit.Systems.UnitDamageSystem.ApplyEnemyReflection
+PATCHED  0x1426E08 Codebase.Unit.Systems.UnitDamageSystem.ResolveDamageToEnemy
+PATCHED  0x1427FE8 Codebase.Unit.Systems.UnitDamageSystem.TrackOutgoingHit
+PATCHED  0x12865A4 CodeBase.Services.Cheats.CheatsModel..ctor
+PATCHED  0x1307104 CodeBase.Services.Cheats.CheatsPanel.Awake
+PATCHED  0x1491A60 Codebase.Core.MainSceneInitializer.get_SkipBackendConnection
+PATCHED  0x14B23A4 Codebase.Core.UserData.SaveSignatures.Verify
+
+== Three experimental options disabled ==
+original size: 40332408
+patched  size: 40332408
+original sha256: ca6cf6540a6c56fe6f83f368da4c78833807b8df594868e73f88161976544815
+patched  sha256: 179a126ad5b700e035ff4b0b8b0cea87bb77e35d893f27fd9f68f6bcd4c70867
+diff bytes: 80
+PATCHED  0x146AC04 Codebase.Economy.CurrencyModel.Get
+PATCHED  0x146ADD4 Codebase.Economy.CurrencyModel.HasEnough
+PATCHED  0x146AD24 Codebase.Economy.CurrencyModel.TrySpend
+PATCHED  0x12F26FC Codebase.Player.Models.PlayerModel.get_Gems
+PATCHED  0x12F285C Codebase.Player.Models.PlayerModel.set_Gems
+PATCHED  0x1424350 Codebase.Unit.Systems.UnitDamageSystem.ApplyDamageToPlayer
+PATCHED  0x1426424 Codebase.Unit.Systems.UnitDamageSystem.ApplyEnemyReflection
+PATCHED  0x1426E08 Codebase.Unit.Systems.UnitDamageSystem.ResolveDamageToEnemy
+PATCHED  0x1427FE8 Codebase.Unit.Systems.UnitDamageSystem.TrackOutgoingHit
+PATCHED  0x12865A4 CodeBase.Services.Cheats.CheatsModel..ctor
+ORIGINAL 0x1307104 CodeBase.Services.Cheats.CheatsPanel.Awake
+ORIGINAL 0x1491A60 Codebase.Core.MainSceneInitializer.get_SkipBackendConnection
+ORIGINAL 0x14B23A4 Codebase.Core.UserData.SaveSignatures.Verify

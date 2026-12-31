@@ -1,0 +1,231 @@
+{
+  "artifact": {
+    "package": "com.multicastgames.butcher",
+    "version_name": "2.2.5",
+    "version_code": 62,
+    "base_apk_sha256": "fcb4da568a4225d6d83286828a48e7c5f4ca5f52e06efcbda99333e5a55c3378",
+    "split_arm64_sha256": "b84c3a37be98db71bbe9c794040f4b62850669761bba13e296be17c09e1441a7",
+    "library": "lib/arm64-v8a/libil2cpp.so",
+    "libil2cpp_sha256": "ca6cf6540a6c56fe6f83f368da4c78833807b8df594868e73f88161976544815",
+    "elf_build_id": "d88158564723a2ba8781c587ca99489936e83ead",
+    "unity_version": "6000.2.6f2",
+    "il2cpp_metadata_version": "31.1",
+    "file_offset_basis": "ELF PT_LOAD mapping; .text virtual address minus 0x4000 for this library"
+  },
+  "notes": [
+    "All replacement byte strings were assembled for AArch64 and checked against the shipped library.",
+    "No patch has been installed or runtime-tested on the device yet.",
+    "Patches are version-specific; verify the original bytes before applying.",
+    "The hidden developer console is present in the scene but CheatsPanel.Awake normally destroys it; restoring it requires UI verification."
+  ],
+  "groups": [
+    {
+      "name": "infinite-soft-currency",
+      "summary": "Infinite crystal dust, geodes, enchantment stones, boss-tower tickets, blacksmith coins, souls, event/quest currencies."
+    },
+    {
+      "name": "infinite-gems",
+      "summary": "Infinite premium gems via the dedicated PlayerModel getter/setter."
+    },
+    {
+      "name": "god-mode",
+      "summary": "Player takes no damage from normal hits or reflection."
+    },
+    {
+      "name": "one-hit-mode",
+      "summary": "Enables the built-in one-hit damage mode flag reads."
+    },
+    {
+      "name": "drop-multiplier",
+      "summary": "Increases the built-in drop-multiplier default from 1 to 10."
+    },
+    {
+      "name": "enable-debug-cheat-panel",
+      "summary": "Potential path to the built-in developer cheat menu."
+    },
+    {
+      "name": "skip-backend",
+      "summary": "Offline/debug startup path."
+    },
+    {
+      "name": "save-editing",
+      "summary": "Local save-signature bypass for offline save editing."
+    }
+  ],
+  "edits": [
+    {
+      "group": "infinite-soft-currency",
+      "description": "Return a large soft-currency balance",
+      "method": "Codebase.Economy.CurrencyModel.Get",
+      "rva": "0x146EC04",
+      "file_offset": "0x146AC04",
+      "size": 20,
+      "original": "FF C3 00 D1 FE 57 01 A9 F4 4F 02 A9 B5 90 00 D0 F3 03 01 AA",
+      "replacement": "00 00 80 D2 C0 8F D0 F2 C0 25 E8 F2 00 00 67 9E C0 03 5F D6",
+      "effect": "returns 999999.0 for every currency key",
+      "status": "verified-bytes, not runtime-tested"
+    },
+    {
+      "group": "infinite-soft-currency",
+      "description": "Force affordability checks true",
+      "method": "Codebase.Economy.CurrencyModel.HasEnough",
+      "rva": "0x146EDD4",
+      "file_offset": "0x146ADD4",
+      "size": 8,
+      "original": "08 20 60 1E 49 01 00 54",
+      "replacement": "20 00 80 52 C0 03 5F D6",
+      "effect": "returns true for any cost",
+      "status": "verified-bytes, not runtime-tested"
+    },
+    {
+      "group": "infinite-soft-currency",
+      "description": "Make soft-currency spends succeed without charging",
+      "method": "Codebase.Economy.CurrencyModel.TrySpend",
+      "rva": "0x146ED24",
+      "file_offset": "0x146AD24",
+      "size": 8,
+      "original": "E8 0F 1D FC FE 57 01 A9",
+      "replacement": "20 00 80 52 C0 03 5F D6",
+      "effect": "returns true without deduction",
+      "status": "verified-bytes, not runtime-tested"
+    },
+    {
+      "group": "infinite-gems",
+      "description": "Return a large gem balance",
+      "method": "Codebase.Player.Models.PlayerModel.get_Gems",
+      "rva": "0x12F66FC",
+      "file_offset": "0x12F26FC",
+      "size": 20,
+      "original": "FF C3 00 D1 FE 57 01 A9 F4 4F 02 A9 74 9C 00 B0 F3 03 00 AA",
+      "replacement": "00 00 80 D2 C0 8F D0 F2 C0 25 E8 F2 00 00 67 9E C0 03 5F D6",
+      "effect": "returns 999999.0; shop checks and gem UI use this getter",
+      "status": "verified-bytes, not runtime-tested"
+    },
+    {
+      "group": "infinite-gems",
+      "description": "Freeze the persisted gem value",
+      "method": "Codebase.Player.Models.PlayerModel.set_Gems",
+      "rva": "0x12F685C",
+      "file_offset": "0x12F285C",
+      "size": 8,
+      "original": "FF C3 00 D1 E8 0B 00 FD",
+      "replacement": "C0 03 5F D6 1F 20 03 D5",
+      "effect": "no-op setter; avoids writing hacked balances and prevents deductions from persisting",
+      "status": "verified-bytes, not runtime-tested"
+    },
+    {
+      "group": "god-mode",
+      "description": "Treat GodMode as enabled for incoming damage",
+      "method": "Codebase.Unit.Systems.UnitDamageSystem.ApplyDamageToPlayer",
+      "rva": "0x1428350",
+      "file_offset": "0x1424350",
+      "size": 4,
+      "original": "08 F1 40 39",
+      "replacement": "28 00 80 52",
+      "effect": "forces the inlined CheatsModel.GodMode read true",
+      "status": "verified-bytes, not runtime-tested"
+    },
+    {
+      "group": "god-mode",
+      "description": "Treat GodMode as enabled for enemy reflection",
+      "method": "Codebase.Unit.Systems.UnitDamageSystem.ApplyEnemyReflection",
+      "rva": "0x142A424",
+      "file_offset": "0x1426424",
+      "size": 4,
+      "original": "08 F1 40 39",
+      "replacement": "28 00 80 52",
+      "effect": "forces the inlined CheatsModel.GodMode read true",
+      "status": "verified-bytes, not runtime-tested"
+    },
+    {
+      "group": "one-hit-mode",
+      "description": "Treat OneHitMode as enabled when resolving enemy damage",
+      "method": "Codebase.Unit.Systems.UnitDamageSystem.ResolveDamageToEnemy",
+      "rva": "0x142AE08",
+      "file_offset": "0x1426E08",
+      "size": 4,
+      "original": "09 15 41 39",
+      "replacement": "29 00 80 52",
+      "effect": "forces the inlined CheatsModel.OneHitMode read true",
+      "status": "verified-bytes, not runtime-tested"
+    },
+    {
+      "group": "one-hit-mode",
+      "description": "Treat OneHitMode as enabled when tracking outgoing hits",
+      "method": "Codebase.Unit.Systems.UnitDamageSystem.TrackOutgoingHit",
+      "rva": "0x142BFE8",
+      "file_offset": "0x1427FE8",
+      "size": 4,
+      "original": "08 15 41 39",
+      "replacement": "28 00 80 52",
+      "effect": "forces the inlined CheatsModel.OneHitMode read true",
+      "status": "verified-bytes, not runtime-tested"
+    },
+    {
+      "group": "drop-multiplier",
+      "description": "Raise initial cheat drop multiplier",
+      "method": "CodeBase.Services.Cheats.CheatsModel..ctor",
+      "rva": "0x128A5A4",
+      "file_offset": "0x12865A4",
+      "size": 4,
+      "original": "28 00 80 52",
+      "replacement": "48 01 80 52",
+      "effect": "sets DropMultiplier field to 10 instead of 1",
+      "status": "verified-bytes, not runtime-tested"
+    },
+    {
+      "group": "enable-debug-cheat-panel",
+      "description": "Replace CheatsPanel.Awake with a jump to Setup",
+      "method": "CodeBase.Services.Cheats.CheatsPanel.Awake",
+      "rva": "0x130B104",
+      "file_offset": "0x1307104",
+      "size": 4,
+      "original": "FE 0F 1E F8",
+      "replacement": "1E 00 00 14",
+      "effect": "avoids the release self-destruct and registers the hidden developer console; scene panel roots may still need activation",
+      "status": "experimental; needs runtime/UI verification"
+    },
+    {
+      "group": "skip-backend",
+      "description": "Force offline/backend-skip debug flag true",
+      "method": "Codebase.Core.MainSceneInitializer.get_SkipBackendConnection",
+      "rva": "0x1495A60",
+      "file_offset": "0x1491A60",
+      "size": 8,
+      "original": "E0 03 1F 2A C0 03 5F D6",
+      "replacement": "20 00 80 52 C0 03 5F D6",
+      "effect": "makes HubInitFlowRunner skip backend login/cloud sync paths",
+      "status": "experimental; may break profile/cloud features"
+    },
+    {
+      "group": "save-editing",
+      "description": "Accept any local save signature",
+      "method": "Codebase.Core.UserData.SaveSignatures.Verify",
+      "rva": "0x14B63A4",
+      "file_offset": "0x14B23A4",
+      "size": 8,
+      "original": "FF 03 01 D1 FE 0B 00 F9",
+      "replacement": "00 00 80 52 C0 03 5F D6",
+      "effect": "returns SaveIntegrity.Valid (0); allows edited local saves, but shared-save trust and cloud checks remain separate",
+      "status": "optional; offline save editing only"
+    }
+  ],
+  "implementation": {
+    "patch_name": "Butcher Hero Unlock",
+    "bundle": "butcher-hero/dist/patches-1.0.0.mpp",
+    "bundle_version": "1.0.0",
+    "bundle_sha256": "93f05971f6f3875614626708499d58359a2cb3e73135d51e133c1fe03bc2e656",
+    "patcher_version": "2.9.2",
+    "options": {
+      "infinite-soft-currency": "infiniteCurrencies",
+      "infinite-gems": "infiniteGems",
+      "god-mode": "godMode",
+      "one-hit-mode": "oneHitMode",
+      "drop-multiplier": "dropMultiplier",
+      "enable-debug-cheat-panel": "enableDebugConsole",
+      "skip-backend": "skipBackendConnection",
+      "save-editing": "bypassSaveSignature"
+    },
+    "tested": "Applied by Morphe CLI to a two-split APKM; all 13 replacement sites verified in the output APK; not installed or runtime-tested."
+  }
+}

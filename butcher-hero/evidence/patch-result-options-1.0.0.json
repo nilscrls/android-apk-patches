@@ -1,0 +1,1 @@
+{"success":true,"outputPath":"<workspace>/butcher-hero/work/output/butcher-hero-2.2.5-safe-options.apk","packageName":"com.multicastgames.butcher","packageVersion":"2.2.5","isMount":false,"appliedPatches":["Butcher Hero Unlock"],"failedPatches":[],"stepResults":[{"step":"PATCHING","success":true},{"step":"REBUILDING","success":true},{"step":"SIGNING","success":true}]}
