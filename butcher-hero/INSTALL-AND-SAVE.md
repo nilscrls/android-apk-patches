@@ -18,9 +18,9 @@ SHA-256 `93f05971f6f3875614626708499d58359a2cb3e73135d51e133c1fe03bc2e656`).
    **1.0.0**.
 5. Open **Butcher Hero**, enable **Butcher Hero Unlock**, and patch.
 
-The root remote source currently points at the Coffee Golf v1.1.0 release.
-This Butcher bundle is a standalone local bundle until a combined repository
-release is published.
+The repository root remote source is now the `v1.2.0` combined release and
+includes **Butcher Hero Unlock** alongside Coffee Golf Unlock. The standalone
+`patches-1.0.0.mpp` in this folder remains available for local use.
 
 ### Morphe Desktop
 

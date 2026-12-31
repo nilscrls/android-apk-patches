@@ -18,10 +18,10 @@ bridges; the arm64 split contains the Unity and IL2CPP native libraries.
 </a>
 
 Click the button to open Morphe and add this repository as a patch source
-scoped to Butcher Hero. The root source currently points at the Coffee Golf
-release; until a combined release is published, the local
-[`dist/patches-1.0.0.mpp`](dist/patches-1.0.0.mpp) is the bundle containing
-**Butcher Hero Unlock**.
+scoped to Butcher Hero. The root `v1.2.0` source bundle includes
+**Butcher Hero Unlock** alongside Coffee Golf Unlock. The standalone
+[`dist/patches-1.0.0.mpp`](dist/patches-1.0.0.mpp) remains available for local
+use.
 
 ## Start here
 

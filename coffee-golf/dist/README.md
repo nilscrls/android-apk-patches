@@ -14,4 +14,5 @@ include a game APK or pre-patched game APK; you need your own Coffee Golf 2.5.3 
 
 A local Morphe Manager source does not publish anything. Import it via **Sources → + → Local**.
 For a remote source, use the **Add to Morphe** button in the root README or add the repository
-URL; root [`../../patches-bundle.json`](../../patches-bundle.json) points to this release asset.
+URL; root [`../../patches-bundle.json`](../../patches-bundle.json) points to the `v1.2.0`
+combined release asset, which includes Coffee Golf Unlock and Butcher Hero Unlock.

@@ -31,6 +31,6 @@ installed or runtime-tested. See
 save-key caveat and the experimental options.
 
 This repository does not include the game APK or pre-patched game APK. The
-root [`../../patches-bundle.json`](../../patches-bundle.json) still points at
-the Coffee Golf v1.1.0 release; this Butcher bundle is distributed separately
-until a combined release is published.
+root [`../../patches-bundle.json`](../../patches-bundle.json) now points at the
+`v1.2.0` combined release, which includes Butcher Hero Unlock. This 1.0.0
+bundle remains available for local use.

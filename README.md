@@ -20,9 +20,8 @@ Multicast Games, or any other app developer.
 | <a href="https://morphe.software/add-source?github=nilscrls/android-apk-patches&amp;app=com.shallotgames.coffeegolf&amp;appName=Coffee%20Golf&amp;appIcon=https%3A%2F%2Fraw.githubusercontent.com%2Fnilscrls%2Fandroid-apk-patches%2Fmain%2Fcoffee-golf%2Fassets%2Fcoffee-golf-icon.png"><img src="coffee-golf/assets/add-to-morphe.svg" alt="Add Coffee Golf to Morphe" height="48"></a> | <a href="https://morphe.software/add-source?github=nilscrls/android-apk-patches&amp;app=com.multicastgames.butcher&amp;appName=Butcher%20Hero&amp;appIcon=https%3A%2F%2Fraw.githubusercontent.com%2Fnilscrls%2Fandroid-apk-patches%2Fmain%2Fbutcher-hero%2Fassets%2Fbutcher-hero-icon.png"><img src="butcher-hero/assets/add-to-morphe.svg" alt="Add Butcher Hero to Morphe" height="48"></a> |
 
 These buttons open Morphe with this repository scoped to the selected app. The
-root source currently serves the Coffee Golf release; the standalone Butcher Hero
-bundle is under [`butcher-hero/dist/`](butcher-hero/dist/) until a combined release
-is published.
+root `v1.2.0` source bundle contains both Coffee Golf Unlock and Butcher Hero
+Unlock.
 
 ## Morphe source
 
@@ -38,9 +37,9 @@ installation notes. For Coffee Golf, see [`coffee-golf/README.md`](coffee-golf/R
 [`butcher-hero/README.md`](butcher-hero/README.md) and
 [`butcher-hero/INSTALL-AND-SAVE.md`](butcher-hero/INSTALL-AND-SAVE.md).
 
-The root `patches-bundle.json` currently points at the Coffee Golf v1.1.0 release. Butcher Hero
-has a standalone prebuilt bundle under [`butcher-hero/dist/`](butcher-hero/dist/) until a combined
-repository release is published.
+The root `patches-bundle.json` points at the `v1.2.0` combined release containing both patches.
+The per-app bundles remain available under [`coffee-golf/dist/`](coffee-golf/dist/) and
+[`butcher-hero/dist/`](butcher-hero/dist/) for local/offline use.
 
 ## Repository layout
 
@@ -65,8 +64,10 @@ butcher-hero/        Butcher Hero research, patch source, and prebuilt bundle
   tools/             IL2CPP map generator and notes
   INSTALL-AND-SAVE.md  source import, installation, and save handling
   README.md          Butcher Hero patch and research overview
-patches-bundle.json  Morphe source metadata (points at the latest release asset)
-patches-list.json    generated patch/target metadata for source consumers
+dist/                 combined prebuilt patches-1.2.0.mpp for the root source
+patch/                combined Gradle project compiling both app patch sources
+patches-bundle.json  Morphe source metadata (v1.2.0 combined release)
+patches-list.json    generated patch/target metadata for both apps
 ```
 
 ## License

@@ -107,9 +107,9 @@ phone’s Play-installed copy has a device-bound Android Keystore save key; see
 - The game’s save key is an Android Keystore key under alias
   `devour_save_signature`. A re-signed APK cannot update the Play install in
   place. Uninstalling deletes the old private data and key.
-- This repository’s root `patches-bundle.json` still points at the Coffee Golf
-  v1.1.0 release. The Butcher bundle is a standalone prebuilt bundle under
-  `butcher-hero/dist/`; a combined repository release is not published yet.
+- This repository’s root `patches-bundle.json` now points at the `v1.2.0`
+  combined release, which includes Butcher Hero Unlock. The standalone
+  `butcher-hero/dist/patches-1.0.0.mpp` bundle remains available for local use.
 
 ## Research
 

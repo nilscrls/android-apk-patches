@@ -1,7 +1,109 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "patches": [
+    {
+      "name": "Butcher Hero Unlock",
+      "description": "Gives effectively infinite currencies and gems, enables God Mode and One Hit, raises the drop multiplier, restores the hidden developer cheat console, skips backend login, and accepts edited local saves.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.multicastgames.butcher",
+          "name": "Butcher Hero",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#F2C200",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.2.5",
+              "versionCodes": {
+                "ARM64_V8A": 62
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "infiniteCurrencies",
+          "title": "Infinite currencies",
+          "description": "Reports 999999 and approves spends for crystal dust, geodes, enchantment stones, boss-tower tickets, blacksmith coins, souls, quest currencies, and event currencies.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "infiniteGems",
+          "title": "Infinite gems",
+          "description": "Makes the player gem balance report 999999 and freezes the persisted gem setter.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "godMode",
+          "title": "God Mode",
+          "description": "Forces the inlined GodMode checks so incoming damage and enemy reflection are ignored.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "oneHitMode",
+          "title": "One Hit mode",
+          "description": "Forces the inlined OneHitMode checks used by enemy damage resolution and outgoing-hit tracking.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "dropMultiplier",
+          "title": "Drop multiplier x10",
+          "description": "Sets the built-in CheatsModel drop multiplier to 10 instead of 1.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "enableDebugConsole",
+          "title": "Enable hidden developer console",
+          "description": "Bypasses the CheatsPanel.Awake self-destruct and jumps to Setup to register the hidden developer console. Experimental: the shipped scene may still need UI-root activation.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "skipBackendConnection",
+          "title": "Skip backend connection",
+          "description": "Forces MainSceneInitializer.SkipBackendConnection true. Experimental: skips backend/cloud login paths and may break profile or cloud features.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "bypassSaveSignature",
+          "title": "Accept edited local saves",
+          "description": "Forces SaveSignatures.Verify to return SaveIntegrity.Valid. This is an offline/save-editing aid; cloud-save and shared-save trust checks remain separate.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        }
+      ]
+    },
     {
       "name": "Coffee Golf Unlock",
       "description": "Grants Unlimited Play, removes forced/Pro Tour ads, skips ad playback for instant rewards, unlocks cosmetics/tournaments/powerups, makes shop actions free, and gives effectively infinite coins and gems.",

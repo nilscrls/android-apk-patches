@@ -13,9 +13,10 @@ The quickest option is the **Add to Morphe** button at the top of the
 https://github.com/nilscrls/android-apk-patches
 ```
 
-The repository's root [`patches-bundle.json`](../patches-bundle.json) points to the `v1.1.0` release
-asset `patches-1.1.0.mpp`. A remote source updates automatically. A local bundle can also be
-added as described below.
+The repository's root [`patches-bundle.json`](../patches-bundle.json) points to the `v1.2.0`
+combined release asset `patches-1.2.0.mpp`, which includes Coffee Golf Unlock and Butcher Hero
+Unlock. A remote source updates automatically. A local bundle can also be added as described
+below.
 
 ## Apply the patch
 

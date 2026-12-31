@@ -19,8 +19,8 @@ Alternatively, add `https://github.com/nilscrls/android-apk-patches` manually in
 **Sources** screen.
 
 The source metadata is at [`../patches-bundle.json`](../patches-bundle.json), which points at the
-`v1.1.0` release asset. The repository has no game APK; you still need your own Coffee Golf
-2.5.3 arm64 APK/APKM.
+`v1.2.0` combined release asset. That bundle includes Coffee Golf Unlock and Butcher Hero Unlock.
+The repository has no game APK; you still need your own Coffee Golf 2.5.3 arm64 APK/APKM.
 
 ## Quick use
 
@@ -29,7 +29,8 @@ The prebuilt patch bundle is [`dist/patches-1.1.0.mpp`](dist/patches-1.1.0.mpp).
 ### Morphe Manager (remote source)
 
 Use the **Add to Morphe** button above, or add the repository URL as a remote source. The
-source scope is only Coffee Golf. It updates from the repository metadata.
+button scopes the source to Coffee Golf, while the combined source also includes Butcher Hero
+Unlock. It updates from the repository metadata.
 
 ### Morphe Manager (local bundle)
 
@@ -132,7 +133,7 @@ coffee-golf/         this app's folder in android-apk-patches
   tools/             disassembly and xref helper scripts
   INSTALL-AND-SAVE.md  source import, installation, and save migration
   README.md          this overview
-../patches-bundle.json  Morphe source metadata (points at the v1.1.0 release asset)
+../patches-bundle.json  Morphe source metadata (v1.2.0 combined release asset)
 ../patches-list.json    generated patch/target metadata for source consumers
 ```
 
