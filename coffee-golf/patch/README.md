@@ -1,4 +1,4 @@
-# Nils Coffee Golf Patches
+# Coffee Golf Patch (android-apk-patches)
 
 Custom [Morphe](https://github.com/MorpheApp/morphe-patcher) patch for **Coffee Golf**
 (`com.shallotgames.coffeegolf`) version **2.5.3**, versionCode 76, arm64-v8a.
@@ -52,7 +52,7 @@ arm64-v8a split, or an already-merged arm64 APK. From the repository root:
 
 ```bash
 java -jar morphe-desktop-2.9.0-all.jar patch \
-  -p dist/patches-1.1.0.mpp \
+  -p coffee-golf/dist/patches-1.1.0.mpp \
   -o coffee-golf-2.5.3-patched.apk \
   coffee-golf-2.5.3.apkm
 ```
@@ -61,7 +61,7 @@ Enable a specific patch and change options:
 
 ```bash
 java -jar morphe-desktop-2.9.0-all.jar patch \
-  -p dist/patches-1.1.0.mpp \
+  -p coffee-golf/dist/patches-1.1.0.mpp \
   -e "Coffee Golf Unlock" \
   -O infiniteCoins=false \
   -o coffee-golf-no-coins.apk \
@@ -106,7 +106,7 @@ contain no save, account, or token data.
 
 The prebuilt bundle and this source are the shareable artifacts in this repository. The repo
 intentionally contains no game APK and no save data. The root
-[`patches-bundle.json`](../patches-bundle.json) makes the repository addable as a remote Morphe
+[`patches-bundle.json`](../../patches-bundle.json) makes the repository addable as a remote Morphe
 source; see [`INSTALL-AND-SAVE.md`](../INSTALL-AND-SAVE.md) for remote and local import steps.
 Keep any pre-patched APK to people who already own Coffee Golf; do not publish or sell a modified
 copy of the game.

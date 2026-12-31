@@ -30,7 +30,7 @@ Authoritative repositories:
 
 The project has a branding restriction: the name "Morphe" cannot be used as the name or primary
 mark of a modified project. A custom patch repository should have its own name. This workspace
-uses **Nils Coffee Golf Patches** for that reason.
+uses **android-apk-patches** for its repository and **Creep Fatheads** for patch bundles for that reason.
 
 ## 2. Patch package and execution model
 
@@ -242,7 +242,7 @@ The template's `release.yml` generates release metadata and performs optional bu
 The custom Coffee Golf project was built with:
 
 ```bash
-cd coffee-golf-patches
+cd android-apk-patches/coffee-golf/patch
 ANDROID_HOME="$HOME/Android/Sdk" \
 ANDROID_SDK_ROOT="$HOME/Android/Sdk" \
 JAVA_HOME="/usr/lib/jvm/temurin-25-jdk-amd64" \

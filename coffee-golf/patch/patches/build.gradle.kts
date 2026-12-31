@@ -14,8 +14,8 @@ group = "app.nils"
 
 patches {
     about {
-        name = "Nils Coffee Golf Patches"
-        description = "Custom patches for Coffee Golf 2.5.3"
+        name = "Creep Fatheads"
+        description = "Custom Android APK patches"
         source = "local"
         author = "Nils"
         contact = "local"

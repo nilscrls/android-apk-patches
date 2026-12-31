@@ -397,7 +397,7 @@ The patch validates all 27 original byte sequences before writing. It edits only
 Build and apply:
 
 ```bash
-cd patch
+cd coffee-golf/patch
 ANDROID_HOME="$HOME/Android/Sdk" \
 ANDROID_SDK_ROOT="$HOME/Android/Sdk" \
 JAVA_HOME="/usr/lib/jvm/temurin-25-jdk-amd64" \
@@ -406,7 +406,7 @@ JAVA_HOME="/usr/lib/jvm/temurin-25-jdk-amd64" \
 
 ```bash
 java -jar morphe-desktop-2.9.0-all.jar patch \
-  -p dist/patches-1.1.0.mpp \
+  -p coffee-golf/dist/patches-1.1.0.mpp \
   -o coffee-golf-2.5.3-patched.apk \
   --validate \
   coffee-golf-2.5.3.apkm
@@ -416,7 +416,7 @@ To disable one option:
 
 ```bash
 java -jar morphe-desktop-2.9.0-all.jar patch \
-  -p dist/patches-1.1.0.mpp \
+  -p coffee-golf/dist/patches-1.1.0.mpp \
   -e "Coffee Golf Unlock" \
   -O infiniteCoins=false \
   -o coffee-golf-no-coins.apk \

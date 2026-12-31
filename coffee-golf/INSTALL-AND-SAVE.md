@@ -10,16 +10,16 @@ The quickest option is the **Add to Morphe** button at the top of the
 [README](README.md), or add this repository as a remote source manually:
 
 ```text
-https://github.com/nilscrls/coffee-golf-patches
+https://github.com/nilscrls/android-apk-patches
 ```
 
-The repository's root [`patches-bundle.json`](patches-bundle.json) points to the `v1.1.0` release
+The repository's root [`patches-bundle.json`](../patches-bundle.json) points to the `v1.1.0` release
 asset `patches-1.1.0.mpp`. A remote source updates automatically. A local bundle can also be
 added as described below.
 
 ## Apply the patch
 
-The prebuilt bundle is [`dist/patches-1.1.0.mpp`](dist/patches-1.1.0.mpp).
+The prebuilt bundle is [`coffee-golf/dist/patches-1.1.0.mpp`](dist/patches-1.1.0.mpp).
 
 ### Morphe Manager (Android, local source)
 
@@ -28,7 +28,7 @@ No public repository is required. The patch bundle is added as a local source:
 1. Open **Morphe Manager**.
 2. Go to **Sources** → **+** → **Local**.
 3. Select `patches-1.1.0.mpp` and tap **Add**.
-4. Enable the source; it appears as **Nils Coffee Golf Patches** version **1.1.0**.
+4. Enable the source; it appears as **Creep Fatheads** version **1.1.0**.
 5. Open **Coffee Golf**, choose **Coffee Golf Unlock**, and patch.
 
 You can also open the `.mpp` from a file manager and choose **Open with Morphe**. If Android
@@ -41,7 +41,7 @@ card and select the new `.mpp`.
 
 ```bash
 java -jar morphe-desktop-2.9.0-all.jar patch \
-  -p patches-1.1.0.mpp \
+  -p coffee-golf/dist/patches-1.1.0.mpp \
   -o coffee-golf-2.5.3-patched.apk \
   coffee-golf-2.5.3.apkm
 ```
